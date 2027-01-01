@@ -1,0 +1,11 @@
+namespace blood_sample_middle
+
+use blood_sample_leaf
+
+pub fn twice() -> i64 {
+    blood_sample_leaf.base() + blood_sample_leaf.base()
+}
+
+test "twice is two" {
+    assert twice() == 2
+}
