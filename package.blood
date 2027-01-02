@@ -1,6 +1,6 @@
 Package {
     name: "blood_sample_middle"
     version: "0.1.2"
-    toolchain: "0.0.29"
+    toolchain: "0.0.30"
     deps: [Dep { name: "blood_sample_leaf", source: .Git { url: "https://github.com/hol-org/blood-sample-leaf.git", tag: "v0.1.1" } }]
 }
