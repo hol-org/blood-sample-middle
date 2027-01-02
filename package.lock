@@ -3,10 +3,12 @@ Lock {
     LockedDep {
       name: "blood_sample_leaf"
       url: "https://github.com/hol-org/blood-sample-leaf.git"
-      version: "0.1.1"
-      ref: "refs/tags/v0.1.1"
-      commit: "08af4498977ad89f0877c4f00ba8f4f876fc280a"
-      hash: "blake3:e2e91f00361f9b35b9ccccf5fff61534ff44d9f27bdaacd95a231007644efe01"
+      version: "0.2.0"
+      ref: "refs/tags/v0.2.0"
+      commit: "979e52651e582879d1b3df91a05011ce5beb4898"
+      hash: "blake3:ede3abacede49e832c0aac21618e7ff2ec00f8e1e5edc1bb8398c1dcceadf625"
+      allow_ffi: true
+      allow_callbacks: ["blood_sample_base"]
     }
   ]
 }
